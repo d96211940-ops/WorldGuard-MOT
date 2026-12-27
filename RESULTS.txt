@@ -1,0 +1,53 @@
+Java 21 · MOT-Performance rc.3 · PlaceholderAPI 2.0.0
+Engine PASS 35 checks, 99 flags
+Spatial PASS 5000 comparisons for 1000 regions
+
+PASS inclusive edge
+PASS wilderness
+PASS guest break
+PASS owner break
+PASS member break
+PASS guest place
+PASS chest private
+PASS chest public
+PASS pvp
+PASS projectile from outside
+PASS pvp to outside
+PASS entry guest
+PASS entry member
+PASS pearl to private
+PASS exit
+PASS water across edge
+PASS piston head across edge
+PASS dispenser across edge
+PASS bucket
+PASS explosion filters only private
+PASS blocked command
+PASS quoted command
+PASS command prefix
+PASS cow by name
+PASS chicken unaffected
+PASS mob spawn
+PASS group flag
+PASS placeholder guest
+PASS placeholder owner
+PASS claim collision
+PASS claim
+PASS owner cannot elevate
+PASS owner can deny pvp
+PASS world isolation
+PASS walk exit
+PASS default teleport exit
+PASS pearl exit blocked
+PASS greeting expands PAPI
+PASS stopfire
+PASS allowfire
+PASS reload
+PASS real blocks created
+PASS core explosion executed
+PASS real explosion boundary
+PASS real tnt cancelled
+PROBE PASS 45
+PASS restart roles
+PASS restart flags
+PROBE PASS 2

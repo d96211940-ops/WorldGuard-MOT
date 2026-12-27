@@ -1,0 +1,16 @@
+# Лимиты /rg claim на игрока в каждом мире. Объём по охватывающему параллелепипеду.
+max-claims: 3
+max-volume: 1000000
+# Пустой список разрешает приват во всех мирах. Указывайте имена папок.
+claim-worlds: []
+# Владелец привата может только запрещать эти действия и снимать свои запреты.
+owner-deny-flags: [chest-access, use, interact, block-break, block-place, pvp, tnt, fire-spread]
+deny-message: "&7Здесь это действие запрещено."
+entry-deny-message: "&7Вход в регион запрещён."
+exit-deny-message: "&7Выход из региона запрещён."
+# Числовые ID Nukkit. Права обхода чёрного списка и регионов независимы.
+blacklist-break: []
+blacklist-place: []
+blacklist-use: []
+blacklist-drop: []
+blacklist-pickup: []

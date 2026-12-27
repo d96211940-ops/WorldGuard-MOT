@@ -1,0 +1,12 @@
+.idea/
+.vscode/
+*.iml
+.gradle/
+build/
+out/
+libs/
+*.class
+*.log
+plugins/
+worlds/
+.DS_Store

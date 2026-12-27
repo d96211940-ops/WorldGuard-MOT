@@ -1,0 +1,13 @@
+name: RegionCheck
+main: example.RegionCheck
+version: 1.0.0
+api: ["1.0.0"]
+depend: [WorldGuard]
+commands:
+  rgcheck:
+    description: Проверка региональных правил в точке игрока
+    usage: /rgcheck
+    permission: regioncheck.use
+permissions:
+  regioncheck.use:
+    default: op

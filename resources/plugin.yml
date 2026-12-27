@@ -1,0 +1,58 @@
+name: WorldGuard
+main: ru.mot.wg.WorldGuard
+version: 1.0.0-beta.1
+api: ["1.0.0"]
+depend: [PlaceholderAPI]
+description: Независимая защита регионов для MOT-Performance
+commands:
+  region:
+    aliases: [rg]
+    description: Управление регионами
+    usage: /rg help
+    permission: worldguard.use
+  worldguard:
+    aliases: [wg]
+    description: Диагностика защиты
+    usage: /wg help
+    permission: worldguard.use
+  god:
+    description: Включить неуязвимость
+    usage: /god
+    permission: worldguard.admin
+  ungod:
+    description: Снять неуязвимость
+    usage: /ungod
+    permission: worldguard.admin
+  heal:
+    description: Восстановить здоровье
+    usage: /heal
+    permission: worldguard.admin
+  slay:
+    description: Убить игрока
+    usage: /slay
+    permission: worldguard.admin
+  stopfire:
+    description: Остановить распространение огня
+    usage: /stopfire
+    permission: worldguard.admin
+  allowfire:
+    description: Вернуть распространение огня
+    usage: /allowfire
+    permission: worldguard.admin
+permissions:
+  worldguard.use:
+    default: true
+  worldguard.claim:
+    default: true
+  worldguard.manage:
+    default: true
+  worldguard.admin:
+    default: op
+  worldguard.teleport:
+    default: op
+  worldguard.bypass:
+    default: op
+  worldguard.blacklist.exempt:
+    default: op
+  worldguard.notify:
+    default: op

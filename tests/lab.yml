@@ -1,0 +1,9 @@
+network-settings:
+  nethernet:
+    enabled: false
+performance-settings:
+  enable-spark: false
+  async-workers: 2
+
+custom-block-settings:
+  auto-download-vanilla-palette: false

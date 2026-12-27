@@ -1,0 +1,5 @@
+name: WGProbe
+main: check.Probe
+api: ["1.0.0"]
+version: 1.0.0
+depend: [WorldGuard, PlaceholderAPI]
